@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AntiGravity — write</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="topbar">
+  <div class="brand"><span class="dot">✦</span>AntiGravity<small>beta</small></div>
+  <nav class="nav">
+    <a href="index.html">Field</a>
+    <a href="write.html">Write</a>
+  </nav>
+</div>
+
+<button class="exit-zerog" id="exitZerog">✦ exit zero-gravity · esc</button>
+
+<div class="shell">
+  <div class="editor-shell">
+
+    <div class="editor-top editor-top-meta">
+      <div class="zerog-toggle">
+        <div class="switch" id="zerogSwitch"><div class="knob"></div></div>
+        <span>Zero-gravity mode</span>
+      </div>
+      <span id="saveState" style="font-family:var(--font-mono);font-size:11.5px;color:var(--text-faint);">saved</span>
+    </div>
+
+    <input type="text" id="titleInput" placeholder="Give it a title" autocomplete="off">
+    <textarea id="bodyInput" placeholder="Start writing. Separate paragraphs with a blank line — everything else fades away once you flip on zero-gravity mode."></textarea>
+
+  </div>
+</div>
+
+<div class="editor-footer-bar">
+  <div class="stats">
+    <span id="wordCount">0 words</span>
+    <span id="readTime">1 min read</span>
+    <span>draft thoughtfulness: <b id="draftScore" style="color:var(--gold)">0</b></span>
+  </div>
+  <div style="display:flex;align-items:center;gap:16px;">
+    <div class="tier-strip" style="width:140px;">
+      <div class="seg"><div class="fill"></div></div>
+      <div class="seg"><div class="fill"></div></div>
+      <div class="seg"><div class="fill"></div></div>
+      <div class="seg"><div class="fill"></div></div>
+    </div>
+    <button class="btn-primary" id="publishBtn" disabled>Publish</button>
+  </div>
+</div>
+
+<script src="js/data.js"></script>
+<script src="js/gravity.js"></script>
+<script src="js/write.js"></script>
+</body>
+</html>

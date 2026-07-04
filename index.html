@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AntiGravity — writing that rises on its own weight</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="topbar">
+  <div class="brand">
+    <span class="dot">✦</span>AntiGravity<small>beta</small>
+  </div>
+  <nav class="nav">
+    <a href="index.html">Field</a>
+    <a href="write.html">Write</a>
+    <a href="#" id="resetLink">Reset demo data</a>
+    <a href="write.html" class="cta">New post</a>
+  </nav>
+</div>
+
+<div class="shell">
+
+  <div class="hero">
+    <div class="eyebrow"><span class="pip"></span>ORDERED BY WEIGHT, NOT TIME</div>
+    <h1>Good writing shouldn't need <em>good timing.</em></h1>
+    <p>Posts here don't sit in chronological order. Each one carries a gravity score built from the quality of the discussion underneath it — not clicks, not likes. Heavy ideas rise. Everything else drifts.</p>
+  </div>
+
+  <div class="feed-controls">
+    <span class="label">6 posts adrift</span>
+    <div class="sort-group">
+      <button class="sort-btn active" data-sort="gravity">By gravity</button>
+      <button class="sort-btn" data-sort="discussed">Most orbited</button>
+      <button class="sort-btn" data-sort="new">Newest</button>
+    </div>
+  </div>
+
+  <div class="gravity-field">
+    <div class="field-grid" id="gravityField"></div>
+  </div>
+
+  <div class="footer-note">AntiGravity is a fully client-side demo — no server, no accounts. All data lives in this browser's local storage.</div>
+</div>
+
+<script src="js/data.js"></script>
+<script src="js/gravity.js"></script>
+<script src="js/app.js"></script>
+<script>
+document.getElementById("resetLink").addEventListener("click", (e)=>{
+  e.preventDefault();
+  if(confirm("Reset all posts, comments and drafts back to the seed demo data?")){
+    agResetAll();
+    renderFeed("gravity");
+  }
+});
+</script>
+</body>
+</html>

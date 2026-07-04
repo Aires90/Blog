@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AntiGravity — post</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="topbar">
+  <div class="brand"><span class="dot">✦</span>AntiGravity<small>beta</small></div>
+  <nav class="nav">
+    <a href="index.html">Field</a>
+    <a href="write.html">Write</a>
+    <a href="write.html" class="cta">New post</a>
+  </nav>
+</div>
+
+<div class="shell">
+  <div class="article-layout">
+
+    <div>
+      <div class="article-head">
+        <span class="kicker" id="articleKicker"></span>
+        <h1 id="articleTitle"></h1>
+        <div class="byline">
+          <span class="avatar"></span>
+          <span id="articleAuthor"></span>
+          <span>·</span>
+          <span id="articleMeta"></span>
+        </div>
+      </div>
+
+      <div class="article-body" id="articleBody"></div>
+
+      <div class="thoughtfulness-panel">
+        <div class="view-toggle" style="margin-bottom:16px;">
+          <button class="active" data-view="orbit">Constellation</button>
+          <button data-view="list">List</button>
+        </div>
+
+        <div id="orbitPanel">
+          <div class="orbit-wrap" id="orbitWrap"></div>
+          <p style="text-align:center;color:var(--text-faint);font-size:12px;font-family:var(--font-mono);margin-top:6px;">click a point to jump to that comment · larger points earned 5+ insight badges</p>
+        </div>
+
+        <h4 style="margin-top:26px;">Discussion</h4>
+        <div id="commentList"></div>
+
+        <div class="compose">
+          <span class="anchor-indicator" id="anchorIndicator" style="display:none;font-family:var(--font-mono);font-size:11px;color:var(--violet);margin-bottom:8px;display:inline-block;"></span>
+          <textarea id="commentTextarea" placeholder="Add to the discussion. Comments are scored for thoughtfulness as you type — quick reactions still post, they just won't carry much weight."></textarea>
+          <div class="compose-foot">
+            <div class="thoughtfulness-pill">
+              <span id="thoughtLabel">thoughtfulness</span>
+              <div class="bar"><div class="bar-fill" id="thoughtBarFill"></div></div>
+            </div>
+            <button class="btn-primary" id="submitComment" disabled>Post comment</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <aside>
+      <div class="sidebar-card">
+        <h4>Gravity</h4>
+        <div class="gravity-meter">
+          <div class="ring" id="gravityRing"><span id="gravityScore">0</span></div>
+          <div class="desc" id="gravityTierLabel"></div>
+        </div>
+      </div>
+      <div class="sidebar-card">
+        <h4>How gravity is calculated</h4>
+        <p style="font-size:13px;color:var(--text-dim);line-height:1.6;margin:0;">Score weights comment tiers (bronze→platinum), insight badges awarded by other readers, and how deeply the piece explores its subject. Likes alone don't move it.</p>
+      </div>
+    </aside>
+  </div>
+</div>
+
+<script src="js/data.js"></script>
+<script src="js/gravity.js"></script>
+<script src="js/post.js"></script>
+</body>
+</html>
